@@ -1,19 +1,17 @@
 ﻿@model ProjetoLoja2dsA.Models.Usuario;
-
+<link href="~/css/estilo.css" rel="stylesheet" />
 @{
     ViewData["Title"] = "Cadastro";
 }
 <form asp-action="Cadastro" method="post">
-    <div>
-        <label>Email</label>
-        <input type="email" name="email" required/>
+    <h1 class="login-title">Se Cadastre Aqui Cadastro </h1>
+  
+    <div class="cadastro-form">
+        <label>Email:</label>
+        <input type="email" name="email" class="form-control" required/>
+        <label>Senha:</label>
+        <input type="password" name="senha" class="form-control" required />
+        <br/>
+        <button type="submit" class="btn-infomation">Cadastrar</button>
     </div>
-
-    <div>
-        <label>Senha</label>
-        <input type="password" name="senha" required />
-    </div>
-    <button type="submit">Cadastrar</button>
-
-
 </form>
